@@ -9,6 +9,17 @@ Currently, the extension supports the following countries:
 
 The implementation is designed to be scalable, allowing additional countries and activity types to be added easily.
 
+see quick demo: 
+
+<div style="display: flex; gap: 10px;">
+  <video width="300" autoplay loop muted playsinline>
+    <source src="screenshots/country_select.mp4" type="video/mp4">
+  </video>
+
+  <video width="300" autoplay loop muted playsinline>
+    <source src="screenshots/file_download.mp4" type="video/mp4">
+  </video>
+</div>
 
 
 ## Motivation
